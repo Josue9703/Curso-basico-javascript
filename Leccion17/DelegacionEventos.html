@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Manejo DOM con JS</title>
+</head>
+<body>
+
+    <h1 id="titulo">Manejo DOM con JS</h1>
+
+    <br/>
+
+    <form action="" id="forma">
+
+        nombre: <input type="text" id="nombre"/>
+        <br/><br/>
+        apellido: <input type="text" id="apellido"/>
+
+    </form>
+    
+
+    <script>
+        const forma = document.getElementById('forma');
+
+
+
+        forma.addEventListener('focus', (evento)=>{
+            evento.target.style.background = 'yellow';
+        }, true);
+
+        forma.addEventListener('blur', (evento)=>{
+            evento.target.style.background = 'white';
+        }, true);
+
+    </script>
+</body>
+</html>

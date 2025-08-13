@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Manejo DOM con JS</title>
+</head>
+<body onload="entrar()">
+
+    <h1 id="titulo">Manejo DOM con JS</h1>
+    <br/>
+    <div id="mostrar"></div>
+
+    <script>
+       function entrar(){
+        alert('entrando a la pagina web');
+        let texto = '';
+        if(navigator.cookieEnabled){
+            texto = 'Cookies estan habilitadas'
+        }
+        else{
+            texto = 'Cookies esta deshabilitadas'
+        }
+        document.getElementById('mostrar').innerHTML = texto;
+       }
+    </script>
+</body>
+</html>

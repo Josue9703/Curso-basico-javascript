@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Ejemplo DOM con JS</title>
+</head>
+<body>
+    <h1 id="cabecero" class="azul">Ejemplo DOM con JavaScript</h1>
+
+    <p id="parrafo1" class="azul">Saludos!</p>
+    
+    <p id="parrafo2" class="azul">Otro parrafo</p>
+
+    <script>
+        //let cabecero = document.getElementById('cabecero');
+        // console.log(`Valor cabecero: ${cabecero.innerHTML}`);
+        
+
+        // let parrafo = document.getElementById('parrafo');
+        // console.log(`Valor parrafo: ${parrafo.innerHTML}`);
+        
+        // let parrafos = document.getElementsByTagName('p');
+
+        // console.log(`No. parrafos: ${parrafos.length}`);
+
+        // for (let i = 0; i < parrafos.length; i++) {
+        //     console.log(parrafos[i].innerHTML);  
+        // }
+
+        // let elementos = document.getElementsByClassName('azul');
+
+        // console.log(`No. de elementos: ${elementos.length}`);
+
+        // for(let elemento of elementos){
+        //     console.log(`${elemento.innerHTML}`)
+        // }
+
+        // for (let i = 0; i < elementos.length; i++) {
+        //     console.log(elementos[i].innerHTML);  
+        // }
+
+        let elementos = document.querySelectorAll('p.azul');
+
+        console.log(`No. de elementos: ${elementos.length}`);
+
+        for(let elemento of elementos){
+            console.log(`${elemento.innerHTML}`)
+        }
+
+    </script>
+    
+</body>
+</html>
